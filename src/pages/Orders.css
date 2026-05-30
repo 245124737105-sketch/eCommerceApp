@@ -1,0 +1,178 @@
+.orders-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 80vh;
+}
+
+.orders-page h1 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.user-greeting {
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+}
+
+.auth-required {
+  background: white;
+  padding: 3rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.auth-required h2 {
+  color: #2c3e50;
+}
+
+.orders-container {
+  min-height: 300px;
+}
+
+.no-orders {
+  background: white;
+  padding: 3rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-orders p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.order-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.order-header h3 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.order-header p {
+  margin: 0.25rem 0 0 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.status.delivered {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.shipped {
+  background-color: #cfe2ff;
+  color: #084298;
+}
+
+.status.processing {
+  background-color: #fff3cd;
+  color: #664d03;
+}
+
+.status.pending {
+  background-color: #e7d4f5;
+  color: #5a1a8c;
+}
+
+.order-body {
+  padding: 1.5rem;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.order-info {
+  display: flex;
+  gap: 1rem;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.order-footer {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background-color: #f8f9fa;
+}
+
+.track-btn,
+.details-btn {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #3498db;
+  background: white;
+  color: #3498db;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.track-btn:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+.details-btn {
+  border-color: #3498db;
+}
+
+.details-btn:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .order-footer {
+    flex-direction: column;
+  }
+
+  .track-btn,
+  .details-btn {
+    width: 100%;
+  }
+}
